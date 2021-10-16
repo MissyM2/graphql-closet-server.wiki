@@ -12,3 +12,6 @@ Create new DB
 
 * create the empty heroku database and specify which app it will be run against
 > heroku addons:create --app=graphql-recipe-server heroku-postgresql:hobby-dev
+
+* view information about the db
+> heroku pg:info --app=graphql-recipe-server
